@@ -2,7 +2,7 @@
 
 A modern, cross-platform digital library for the desktop era
 
-Managing digital books today often means juggling different apps—one for PDFs, another for EPUBs, and yet another for DOCX files—each with inconsistent reading experiences, limited customization, and poor accessibility options. BookTheque solves this problem by bringing all your digital books into a single, professional-grade desktop application.
+Managing digital books today often means juggling different apps, one for PDFs, another for EPUBs, and yet another for DOCX files, each with inconsistent reading experiences, limited customization, and poor accessibility options. BookTheque solves this problem by bringing all your digital books into a single, professional-grade desktop application.
 
 With support for multiple formats, advanced customization, accessibility-first design, and seamless library organization (including network-mounted directories), BookTheque provides a unified, distraction-free, and highly customizable reading environment. Unlike fragmented commercial solutions, it is open-source, cross-platform, and privacy-friendly—your library and data stay local, secure, and fully under your control.
 

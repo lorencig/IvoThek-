@@ -1,0 +1,81 @@
+{
+  "name": "booktheque",
+  "version": "1.0.0",
+  "description": "Digital library management system",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder",
+    "build:portable": "electron-builder --win portable",
+    "build:installer": "electron-builder --win nsis",
+    "build:all": "electron-builder --win portable,nsis",
+    "clean": "rimraf dist",
+    "package:win": "electron-packager . BookTheque --platform=win32 --arch=x64 --out=dist --overwrite",
+    "package:portable": "electron-packager . BookTheque --platform=win32 --arch=x64 --out=dist --overwrite --asar"
+  },
+  "keywords": [
+    "electron",
+    "books",
+    "reader",
+    "library",
+    "pdf",
+    "epub",
+    "docx"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1",
+    "electron-packager": "^17.1.2",
+    "rimraf": "^5.0.5"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "epub": "^1.3.0",
+    "express": "^4.18.2",
+    "fs-extra": "^11.2.0",
+    "mammoth": "^1.10.0",
+    "path": "^0.12.7",
+    "pdfjs-dist": "^4.0.379"
+  },
+  "build": {
+    "appId": "com.booktheque.app",
+    "productName": "BookTheque",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "node_modules/**/*",
+      "assets/**/*"
+    ],
+    "win": {
+      "target": "portable",
+      "icon": "src/assets/icon.ico"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "src/assets/icon.ico"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "src/assets/icon.ico"
+    },
+    "portable": {
+      "artifactName": "BookTheque-Portable.exe"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "BookTheque",
+      "installerIcon": "src/assets/icon.ico",
+      "uninstallerIcon": "src/assets/icon.ico"
+    }
+  }
+}
